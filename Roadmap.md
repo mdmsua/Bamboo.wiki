@@ -1,6 +1,4 @@
-# Roadmap
-## 1.1
-### Features
+# 1.1
 * Edit server information (name, location, username and password)
 * iCloud synchronisation for server list
 * TouchID for server list
