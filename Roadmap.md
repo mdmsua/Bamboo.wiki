@@ -4,3 +4,7 @@
 * TouchID for server list
 * Paging for dashboard
 * Search for dashboard
+
+# 1.2
+* Favorites
+* Remote push notifications for builds
